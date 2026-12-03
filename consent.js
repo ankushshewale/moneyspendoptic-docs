@@ -73,7 +73,7 @@
     box.setAttribute('role', 'region');
     box.setAttribute('aria-label', 'Cookie choice');
     box.innerHTML = '<p>We use Google Analytics cookies to count visits to this website, only if you accept. ' +
-      '<a href="privacy.html#this-website-and-fonts">Learn more</a></p>' +
+      '<a href="privacy.html#this-website-and-fonts">How this site uses cookies</a></p>' +
       '<div class="ck-b"><button type="button" class="no">Decline</button><button type="button" class="yes">Accept</button></div>';
     box.querySelector('.yes').addEventListener('click', function () { choose('yes'); });
     box.querySelector('.no').addEventListener('click', function () { choose('no'); });

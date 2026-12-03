@@ -24,7 +24,7 @@
       var im = $('img', li), slide = document.createElement('div');
       slide.className = 'lb-slide' + (li.closest('#pcgal') ? ' wide' : '');
       var big = document.createElement('img');
-      big.src = im.currentSrc || im.src; big.alt = im.alt; big.loading = 'lazy'; big.decoding = 'async';
+      big.src = im.src; big.alt = im.alt; big.loading = 'lazy'; big.decoding = 'async';
       var cap = document.createElement('div');
       cap.className = 'lb-use';
       var t = document.createElement('b'); t.textContent = $('h3', li).textContent;
@@ -62,7 +62,7 @@
     lbIdx = -1; lbFrom = document.activeElement;
     lbStage.hidden = false; lbTrack.hidden = true; lbCount.hidden = true;
     lbPrev.hidden = lbNext.hidden = true;
-    lbImg.src = img.currentSrc || img.src; lbImg.alt = img.alt || '';
+    lbImg.src = img.src; lbImg.alt = img.alt || '';
     lbCap.textContent = img.alt || '';
     lbOpen();
   }
